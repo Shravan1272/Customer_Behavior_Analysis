@@ -214,7 +214,7 @@ This project demonstrates end-to-end data analytics skills including data cleani
 
 ## Author
 
-**[Your Name]**
+**Shravan**
 
 Final Year Computer Engineering Student
 Aspiring Data Analyst | SQL | Python | Power BI | Data Visualization
